@@ -39,7 +39,7 @@ const shareStatus = document.querySelector('#share-status');
 if (shareButton) {
   const shareData = {
     title: 'Ciszej na Osiedlu Nauczycielskim',
-    text: 'Miasto odpowiedziało na petycję 159 mieszkańców. Wyjaśniamy rozbieżności w danych o ruchu, zapowiedź badań na 2027 r. i kolejne działania w sprawie hałasu przy domach.',
+    text: 'Tarnów rozbudowuje Lwowską, obok powstaje park handlowy. 159 mieszkańców podpisało petycję o badania. Zobacz pomiary, prognozy i stanowisko ministerstwa.',
     url: 'https://ciszejnaosiedlunauczycielskim.pl/'
   };
 
@@ -65,7 +65,7 @@ if (shareButton) {
       window.prompt('Skopiuj link do strony:', shareData.url);
     } catch (error) {
       if (error?.name !== 'AbortError') {
-        console.error('Nie udało się udostępnić strony.', error);
+        if (shareStatus) shareStatus.textContent = 'Nie udało się udostępnić strony. Skopiuj adres z paska przeglądarki.';
       }
     }
   });

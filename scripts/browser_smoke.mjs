@@ -13,6 +13,7 @@ const pages = [
   'zrodla.html',
 ];
 const viewports = [
+  ...[320,360,375,393,414,430,1024,1440].map(width=>({width,height:width>999?950:844,label:'width-'+width})),
   { width: 390, height: 844, label: 'iphone' },
   { width: 768, height: 1024, label: 'tablet' },
   { width: 1280, height: 900, label: 'desktop' },
@@ -28,6 +29,33 @@ for (const viewport of viewports) {
   for (const file of pages) {
     const res = await page.goto(base + file, { waitUntil: 'load', timeout: 20000 });
     if (!res || res.status() !== 200) errors.push(file + ' ' + viewport.label + ': status HTTP ' + res?.status());
+    if(file==='zrodla.html') await page.locator('details').evaluateAll(nodes=>nodes.forEach(node=>node.open=true));
+    if(file==='index.html' && viewport.width===390){
+      await page.evaluate(()=>Object.defineProperty(navigator,'share',{value:data=>{window.testShare=data;}}));
+      await page.click('#share-button');
+      if(!await page.evaluate(()=>window.testShare?.url===document.querySelector('link[rel=canonical]').href && window.testShare.text.includes('Lwowską'))) errors.push('Treść udostępniania');
+      const pdf = await page.request.get(base+'documents/petycja-osiedle-nauczycielskie-wersja-publiczna.pdf');
+      if(!pdf.ok() || !(await pdf.body()).subarray(0,5).equals(Buffer.from('%PDF-'))) errors.push('Nieprawidłowy PDF petycji');
+      await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+    }
+    const checks=await page.evaluate(()=>{
+      const issues=[];
+      for(const chart of document.querySelectorAll('.traffic')){
+        const max=Number(chart.querySelector('.axis span:last-child').textContent.replace(/\s/g,''));
+        for (const row of chart.querySelectorAll('.series')){
+          const value=Number(row.querySelector('strong').textContent.replace(/\s/g,''));
+          const bar=row.querySelector('i').getBoundingClientRect();
+          if(Math.abs(bar.width-row.querySelector('.track').getBoundingClientRect().width*value/max)>1 || !bar.width) issues.push('Nieprawidłowy słupek '+value);
+        }
+      }
+      for(const el of document.querySelectorAll('main h1,main h2,main .human-fact-list strong,main .series,main .actions > a')){
+        const rect=el.getBoundingClientRect();
+        if(rect.left< -1 || rect.right>innerWidth+1 || el.scrollWidth>el.clientWidth+2) issues.push('Nie mieści się: '+el.textContent.slice(0,40));
+      }
+      if(document.querySelector('meta[property="og:url"]').content!==document.querySelector('link[rel=canonical]').href) issues.push('Niespójny canonical');
+      return issues;
+    });
+    for(const check of checks) errors.push(file+' '+viewport.width+' '+check);
     const info = await page.evaluate(() => {
       const menu = document.getElementById('menu');
       const nav = document.getElementById('nav');
@@ -83,5 +111,5 @@ if (errors.length) {
   errors.forEach(err => console.error('- ' + err));
   process.exitCode = 1;
 } else {
-  console.log('Audyt przeglądarkowy: 7 podstron x 3 szerokości, 0 błędów JS, 0 globalnych przepełnień i poprawne menu.');
+  console.log('Audyt przeglądarkowy: 7 podstron x 11 szerokości, 0 błędów JS, 0 globalnych przepełnień i poprawne menu.');
 }
