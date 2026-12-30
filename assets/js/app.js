@@ -39,7 +39,7 @@ const shareStatus = document.querySelector('#share-status');
 if (shareButton) {
   const shareData = {
     title: 'Ciszej na Osiedlu Nauczycielskim',
-    text: 'Tarnów rozbudowuje Lwowską, obok powstaje park handlowy. 159 mieszkańców podpisało petycję o badania. Zobacz pomiary, prognozy i stanowisko ministerstwa.',
+    text: 'Mieszkamy między Lwowską a obwodnicą Tarnowa. Chcemy, by po otwarciu drogi i parku handlowego miasto zmierzyło hałas z obu dróg przy naszych domach.',
     url: 'https://ciszejnaosiedlunauczycielskim.pl/'
   };
 
