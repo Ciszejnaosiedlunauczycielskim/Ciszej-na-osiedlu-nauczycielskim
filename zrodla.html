@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#92212b">
+  <meta name="theme-color" content="#111318">
   <title>Dokumenty i źródła | Ciszej na Osiedlu Nauczycielskim</title>
   <meta name="description" content="Archiwum inicjatywy w Tarnowie. Petycja, wyniki pomiarów, decyzje i pytania ministerstwa do obu urzędów.">
   <link rel="canonical" href="https://ciszejnaosiedlunauczycielskim.pl/zrodla.html">
@@ -23,25 +23,24 @@
   <meta name="twitter:image" content="https://ciszejnaosiedlunauczycielskim.pl/assets/img/WIDOK%20NA%20OSIEDLE%20W%20KLINIE.jpeg">
   <meta name="twitter:image:alt" content="Osiedle Nauczycielskie pomiędzy DK94 a ulicą Lwowską">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/znak.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=84">
+  <link rel="stylesheet" href="assets/css/osiedle.css?v=101">
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
   <a class="skip" href="#main">Przejdź do treści</a>
 
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="./" aria-label="Ciszej na Osiedlu Nauczycielskim — strona główna">
-        <b>Ciszej</b>
-        <span>na Osiedlu Nauczycielskim</span>
-      </a>
-      <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <a class="brand" href="./"><svg viewBox="0 0 52 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="none" stroke="#d71920" stroke-linecap="round" stroke-width="4"><path d="M3 25v5m7-12v18m32-18v18m7-11v5M17 39V17l9-10 9 10v22M23 23v10m6-13v16"/></g></svg><span><b>Ciszej</b> na Osiedlu Nauczycielskim</span></a>
+      <button hidden id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" aria-label="Główna nawigacja">
         <a href="./">Start</a>
+        <a href="./#czego-chcemy">Postulaty</a>
         <a href="historia-sprawy.html">Historia</a>
         <a href="dane.html">Dane</a>
-        <a href="inwestycje.html">Otoczenie</a>
+        <a href="inwestycje.html">Inwestycje</a>
         <a href="aktualnosci.html">Aktualności</a>
         <a href="media.html">Media</a>
         <a href="zrodla.html" aria-current="page">Dokumenty</a>
@@ -62,10 +61,7 @@
 
     <section class="section alt">
       <div class="wrap narrow">
-        <div class="source-legend" aria-label="Legenda statusu źródeł">
-          <span class="evidence-tag document">Oficjalny dokument: link do źródła</span>
-          <span class="evidence-tag archive">Kopia posiadana, nieopublikowana</span>
-        </div>
+        <form hidden id="filters" role="search"><label>Szukaj w dokumentach<input type="search" id="search" placeholder="Np. Lwowska, D07, sanepid"></label><label>Dostępność<select id="access"><option value="">Wszystkie źródła</option><option value="document">Link do materiału</option><option value="archive">Opis lub wyciąg</option></select></label><button type="reset">Wyczyść</button><output aria-live="polite" id="count"></output></form>
 
 <div class="source-archive">
 <article class="source-record" id="mkis-miasto"><div class="source-record-head"><span class="evidence-tag archive">Dokument posiadany</span><time>29.12.2026</time></div><h2>Ministerstwo Klimatu i Środowiska – pismo do Prezydenta Tarnowa</h2><p>Departament Instrumentów Środowiskowych · DIŚ-V.055.104.2026.ALS</p><blockquote>„Z tego względu powoływanie się wyłącznie na wyniki strategicznego mapowania hałasu i ustalenia programu ochrony środowiska przed hałasem nie jest wystarczające do oceny aktualnych uciążliwości akustycznych zgłaszanych przez mieszkańców Osiedla Nauczycielskiego.”</blockquote><details><summary>Pytania ministerstwa (7) · zanonimizowany wyciąg</summary><ol><li>Czy na Osiedlu Nauczycielskim i w jego sąsiedztwie wykonywano pomiary hałasu komunikacyjnego, w szczególności z wykorzystaniem wskaźników LAeqD i LAeqN? Proszę o wskazanie terminów, lokalizacji i wyników pomiarów, w tym stwierdzonych przekroczeń dopuszczalnych poziomów hałasu, oraz przekazanie dostępnej dokumentacji.</li>
@@ -78,7 +74,7 @@
 <article class="source-record" id="mkis-region"><div class="source-record-head"><span class="evidence-tag archive">Dokument posiadany</span><time>29.12.2026</time></div><h2>Ministerstwo Klimatu i Środowiska – pismo do Urzędu Marszałkowskiego Województwa Małopolskiego</h2><p>Departament Instrumentów Środowiskowych · DIŚ-V.055.104.2026.ALS</p><details><summary>Pytania ministerstwa (4) · zanonimizowany wyciąg</summary><ol><li>Czy do Marszałka Województwa Małopolskiego wpływały zgłoszenia dotyczące uciążliwości hałasowych DK73 i DK94 na Osiedlu Nauczycielskim w Tarnowie? Jakie działania podjęto w związku z tymi zgłoszeniami?</li>
 <li>Czy organ dysponuje wynikami pomiarów lub innymi opracowaniami dotyczącymi oddziaływania akustycznego wskazanych dróg, w szczególności dokumentującymi przekroczenia dopuszczalnych poziomów hałasu? Proszę o przedstawienie tych wyników.</li>
 <li>Czy w odniesieniu do wskazanych odcinków dróg prowadzono postępowania na podstawie art. 237 lub art. 362 ust. 1–3 Poś albo analizowano potrzebę zastosowania tych przepisów? Proszę o przedstawienie dokonanych ustaleń i podjętych rozstrzygnięć, a w przypadku odstąpienia od działań o wskazanie przyczyn.</li>
-<li>Czy w ramach realizacji programu ochrony środowiska przed hałasem dla województwa małopolskiego dokonano oceny skuteczności działań ograniczających hałas w rejonie Osiedla Nauczycielskiego, w szczególności dotyczących modernizacji ul. Lwowskiej? Czy w świetle posiadanych informacji organ przewiduje podjęcie dalszych działań w ramach swoich kompetencji? Proszę również o wskazanie, czy w ramach dotychczasowych działań podejmowano współpracę z Prezydentem Miasta Tarnowa w zakresie rozpoznania i ograniczenia uciążliwości hałasowych występujących na Osiedlu Nauczycielskim.</li></ol><p>„Proszę o udzielenie odpowiedzi w terminie 14 dni od dnia otrzymania niniejszego pisma.”</p></details></article><article class="source-record" id="tr-ki-06"><div class="source-record-head"><span class="evidence-tag archive">Dokument posiadany</span><time>29.12.2026</time></div><h2>Urząd Marszałkowski – modernizacja DK73, TR_KI_06</h2><p>Departament Środowiska, SR-V.706.1.4.2026. Odpowiedź na wniosek z 29 października wraz ze sprawozdaniami Tarnowa za lata 2024 i 2025. W programie wojewódzkim opis zadania znajduje się w tabeli 90.</p><a href="#posph-malopolska">Program wojewódzki</a></article><article class="source-record" id="petycja"><div class="source-record-head"><span class="evidence-tag archive">Dokument posiadany</span><time>11.09.2026</time></div><h2>Petycja mieszkańców · 159 podpisów</h2><p>Wersja publiczna bez listy podpisów. Egzemplarz dla miasta znajduje się w aktach D01, s. 3–7.</p><a href="documents/petycja-osiedle-nauczycielskie-wersja-publiczna.pdf">Petycja w PDF (6,2 MB)</a></article>
+<li>Czy w ramach realizacji programu ochrony środowiska przed hałasem dla województwa małopolskiego dokonano oceny skuteczności działań ograniczających hałas w rejonie Osiedla Nauczycielskiego, w szczególności dotyczących modernizacji ul. Lwowskiej? Czy w świetle posiadanych informacji organ przewiduje podjęcie dalszych działań w ramach swoich kompetencji? Proszę również o wskazanie, czy w ramach dotychczasowych działań podejmowano współpracę z Prezydentem Miasta Tarnowa w zakresie rozpoznania i ograniczenia uciążliwości hałasowych występujących na Osiedlu Nauczycielskim.</li></ol><p>„Proszę o udzielenie odpowiedzi w terminie 14 dni od dnia otrzymania niniejszego pisma.”</p></details></article><article class="source-record" id="tr-ki-06"><div class="source-record-head"><span class="evidence-tag archive">Dokument posiadany</span><time>29.12.2026</time></div><h2>Urząd Marszałkowski – modernizacja DK73, TR_KI_06</h2><p>Departament Środowiska, SR-V.706.1.4.2026. Odpowiedź na wniosek z 29 października wraz ze sprawozdaniami Tarnowa za lata 2024 i 2025. W programie wojewódzkim opis zadania znajduje się w tabeli 90.</p><a href="#posph-malopolska">Program wojewódzki</a></article><article class="source-record" id="petycja"><div class="source-record-head"><span class="evidence-tag document">Petycja publiczna · PDF</span><time>11.09.2026</time></div><h2>Petycja mieszkańców · 159 podpisów</h2><p>Wersja publiczna bez listy podpisów. Egzemplarz dla miasta znajduje się w aktach D01, s. 3–7.</p><a href="documents/petycja-osiedle-nauczycielskie-wersja-publiczna.pdf">Petycja w PDF (6,2 MB)</a></article>
 
           <article class="source-record" id="dokumentacja-2011">
             <div class="source-record-head">
@@ -301,18 +297,19 @@
       <nav class="footer-nav" aria-label="Nawigacja w stopce">
         <a href="historia-sprawy.html">Historia</a>
         <a href="dane.html">Dane</a>
-        <a href="inwestycje.html">Otoczenie</a>
+        <a href="inwestycje.html">Inwestycje</a>
         <a href="aktualnosci.html">Aktualności</a>
         <a href="media.html">Media</a>
         <a href="zrodla.html">Dokumenty</a>
       </nav>
-      <a class="footer-contact" href="mailto:ciszejnaosiedlunauczycielskim@gmail.com">Kontakt</a>
+      <a class="footer-contact" href="mailto:ciszejnaosiedlunauczycielskim@gmail.com">Kontakt ↗</a>
     </div>
     <div class="wrap footer-meta">
       <span>© <span id="year"></span> Ciszej na Osiedlu Nauczycielskim</span>
       <span>Opis sprawy opieramy na wskazanych dokumentach i źródłach.</span>
     </div>
   </footer>
-  <script src="assets/js/app.js?v=44" defer></script>
+  <script src="assets/js/osiedle.js?v=101" defer></script>
 </body>
 </html>
+

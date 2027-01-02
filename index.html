@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#92212b">
+  <meta name="theme-color" content="#111318">
   <title>Tarnów · Ruch i hałas na Osiedlu Nauczycielskim | Ciszej</title>
   <meta name="description" content="159 mieszkańców podpisało petycję. Żądamy pomiarów łącznego hałasu z Lwowskiej i obwodnicy przy naszych domach, w dzień i w nocy.">
   <link rel="canonical" href="https://ciszejnaosiedlunauczycielskim.pl/">
@@ -23,55 +23,25 @@
   <meta name="twitter:image" content="https://ciszejnaosiedlunauczycielskim.pl/assets/img/WIDOK%20NA%20OSIEDLE%20W%20KLINIE.jpeg">
   <meta name="twitter:image:alt" content="Osiedle Nauczycielskie pomiędzy DK94 a ulicą Lwowską">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/znak.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=84">
-<style>
-#main{--red:#bd1026}
-#top h1,#main .chapter h2{overflow-wrap:anywhere}#top{background:#bd1026;color:white;padding:clamp(28px,4vw,60px) 0}
-#top :is(p,h1,a,button,figcaption){color:white}
-#top h1{font:900 clamp(2.4rem,4.6vw,4.15rem)/1.01 system-ui,sans-serif;letter-spacing:-.052em;margin:.32em 0}
-#top .kicker{display:flex;align-items:center;gap:12px;font-size:.73rem}
-#top .kicker svg{width:62px;flex:none}
-#top .actions a:first-child{background:white;color:#aa0c20;text-decoration:none;font-weight:800}
-#top .actions button{text-decoration:underline}
-#top img{border-radius:0;box-shadow:8px 8px 0 #800718}
-#top figcaption{margin:1rem 0 0;font-size:.84rem}
-#main .deadline{background:#1b1b20;color:white}
-.deadline .wrap{display:flex;align-items:center;gap:2rem;padding-block:1.55rem}
-#main .deadline b{font:900 clamp(2.4rem,4vw,4rem)/1 system-ui;color:#ff5362;letter-spacing:-.05em}
-#main .deadline p{margin:0;color:white;font-size:1.05rem;line-height:1.45}
-#main .deadline a{color:white;font-weight:700;flex:none}
-#main .chapter h2{font:850 clamp(1.95rem,3vw,3rem)/1.08 system-ui;letter-spacing:-.045em;color:var(--red)}
-#main .chapter h3{font:800 clamp(1.35rem,2.1vw,1.9rem)/1.17 system-ui;letter-spacing:-.028em;margin:0 0 .8rem}
-#main .chapter :is(b,strong){color:#ae0a22}
-#main .human-fact-list>div+div,#ministerstwo{border-top:4px solid var(--red);margin-top:2rem!important;padding-top:1.6rem}
-#main .bars{background:#f9edeb;padding:1.15rem;margin:1.2rem 0}
-#main .bars figcaption{margin:0 0 .8rem;color:#432429;font-weight:700}
-.bars div{display:flex;gap:.45rem;justify-content:space-between;font:600 .94rem/1.35 system-ui}
-.bars b{white-space:nowrap;font-variant-numeric:tabular-nums}
-.bars i{display:block;background:var(--red);height:16px;margin:.38rem 0 .85rem}
-.bars i:last-child{margin-bottom:0}
-#main .bars i.grey{background:#42454e}
-#main .impact{font:900 clamp(2.8rem,5vw,4.3rem)/1 system-ui;letter-spacing:-.055em;color:var(--red);margin:.1em 0}
-@media(max-width:739px){.deadline .wrap{display:grid;gap:.6rem}#top h1{font-size:clamp(1.85rem,9.5vw,3.8rem)}#top .kicker{letter-spacing:.06em;font-size:.68rem}#top .kicker svg{width:42px}#top .actions{gap:.7rem}#top .actions a:first-child{padding:.65rem .82rem}}
-</style>
+  <link rel="stylesheet" href="assets/css/osiedle.css?v=101">
+
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
-<body class="district">
+<body>
   <a class="skip" href="#main">Przejdź do treści</a>
 
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="./" aria-label="Ciszej na Osiedlu Nauczycielskim — strona główna">
-        <b>Ciszej</b>
-        <span>na Osiedlu Nauczycielskim</span>
-      </a>
-      <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <a class="brand" href="./"><svg viewBox="0 0 52 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="none" stroke="#d71920" stroke-linecap="round" stroke-width="4"><path d="M3 25v5m7-12v18m32-18v18m7-11v5M17 39V17l9-10 9 10v22M23 23v10m6-13v16"/></g></svg><span><b>Ciszej</b> na Osiedlu Nauczycielskim</span></a>
+      <button hidden id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" aria-label="Główna nawigacja">
         <a href="./" aria-current="page">Start</a>
+        <a href="./#czego-chcemy">Postulaty</a>
         <a href="historia-sprawy.html">Historia</a>
         <a href="dane.html">Dane</a>
-        <a href="inwestycje.html">Otoczenie</a>
+        <a href="inwestycje.html">Inwestycje</a>
         <a href="aktualnosci.html">Aktualności</a>
         <a href="media.html">Media</a>
         <a href="zrodla.html">Dokumenty</a>
@@ -79,64 +49,85 @@
     </div>
   </header>
 
-  <main id="main" class="report">
-<section class="human-hero" id="top">
-<div class="wrap human-place-grid">
+  <main id="main">
+<section id="top" class="hero">
+<div class="wrap duo">
 <div id="o-co-chodzi">
-<p class="kicker"><svg aria-hidden="true" viewBox="0 0 75 40"><path stroke="currentColor" stroke-width="3" d="M2 17.5v5M7 15v10M12 10.5v19M17 15.5v9M22 7v26M27 1v38M32 10.5v19M37 15.5v9M42 12v16M47 5v30M52 10v20M57 16.5v7M62 13v14M67 15.5v9M72 18v4"/></svg>Osiedle Nauczycielskie · Tarnów</p>
-<h1>Żądamy pomiarów hałasu przy naszych domach</h1>
-<p>Z jednej strony Lwowska, z drugiej obwodnica. <strong>Jak głośno jest na osiedlu, gdy słyszymy obie drogi naraz?</strong></p>
-<p>159 mieszkańców podpisało petycję. Miasto wciąż nie potwierdziło, czy po otwarciu parku i przywróceniu pełnego ruchu na Lwowskiej zbada łączny hałas z obu dróg w dzień i w nocy.</p>
-<div class="actions"><a href="#co-wiemy">Zobacz dane ↓</a><button type="button" id="share-button">Udostępnij</button><span class="sr-only" id="share-status" role="status" aria-live="polite"></span></div>
+<p class="label">Tarnów &nbsp; / &nbsp; Osiedle Nauczycielskie</p>
+<h1>Żądamy pomiarów <em>hałasu</em> przy naszych domach</h1>
+<p>Z jednej strony Lwowska, z drugiej obwodnica. Słyszymy obie drogi naraz. Chcemy wiedzieć, <strong>jak głośno jest przy domach w dzień i w nocy.</strong> Pod petycją podpisało się 159 mieszkańców.</p>
+<div class="actions"><a class="btn" href="#czego-chcemy">Nasze postulaty ↓</a><a href="#co-wiemy">Dlaczego żądamy badań?</a></div>
 </div>
-<figure id="inwestycje"><a href="assets/img/WIDOK%20NA%20OSIEDLE%20W%20KLINIE.jpeg"><img src="assets/img/WIDOK%20NA%20OSIEDLE%20W%20KLINIE.jpeg" width="2015" height="1133" fetchpriority="high" alt="Powiększ zdjęcie lotnicze osiedla między DK94 po lewej a Lwowską po prawej"></a>
-<figcaption>Osiedle między obwodnicą (DK94) po lewej a Lwowską (DK73) po prawej. <a href="inwestycje.html">Inwestycje w okolicy</a></figcaption></figure>
+<figure id="inwestycje">
+<a class="map" href="assets/img/WIDOK%20NA%20OSIEDLE%20W%20KLINIE.jpeg">
+<img src="assets/img/osiedle.webp" srcset="assets/img/osiedle-sm.webp 800w, assets/img/osiedle.webp 1600w" sizes="(max-width:900px) 94vw, 56vw" width="1600" height="900" alt="Powiększ zdjęcie. Zabudowa osiedla między obwodnicą po lewej i ulicą Lwowską po prawej" fetchpriority="high">
+<svg viewBox="0 0 550 309" aria-hidden="true"><g fill="none" stroke="white" stroke-width="2.2"><path d="M259 65V147M76 249L27 196M466 246L516 193"/><g stroke-width="3" stroke-dasharray="6 4"><path d="M50 176L142 154M487 175L375 154"/></g><path stroke-width="4" d="M129 146l13 8-8 13M388 146l-13 8 8 13"/></g><g stroke="white" stroke-width="2" fill="#d71920"><circle cx="259" cy="147" r="6"/><circle cx="27" cy="196" r="5"/><circle cx="516" cy="193" r="5"/></g></svg>
+<span class="pin district">Osiedle Nauczycielskie</span><span class="pin west">DK94 · Obwodnica</span><span class="pin east">DK73 · Lwowska</span></a>
+<figcaption>Strzałki pokazują, skąd dobiega hałas. To schemat poglądowy. <a href="inwestycje.html">Poznaj okolicę ↗︎</a></figcaption>
+</figure>
 </div></section>
-
-<div class="deadline"><div class="wrap"><b>2027</b><p><strong>W 2027 roku miasto powinno zatwierdzić plan, metodykę i punkty pomiarowe na osiedlu.</strong> Po otwarciu obu inwestycji pomiary powinny ruszyć od razu.</p><a href="#czego-chcemy">Nasze postulaty ↓</a></div></div>
-<section class="chapter" id="co-wiemy">
-<div><p class="kicker">Co wynika z dokumentów</p><h2>Dlaczego żądamy badań?</h2></div>
-<div class="human-fact-list" style="display:block;margin:0">
-<div id="lwowska"><p class="kicker">Lwowska · DK73</p><h3 id="dane">Na Lwowskiej w 16 godzin naliczono więcej aut, niż przewidziano na całą dobę</h3>
-<p>6 i 7 kwietnia 2016 r. między szpitalem a Karpacką od godz. 6 do 22 naliczono kolejno <b>14 447 i 14 840 pojazdów</b>. Rok później do obliczeń hałasu na tym samym odcinku przyjęto prognozę na 2019 r. wynoszącą <b>11 530 pojazdów na dobę</b>.</p>
-<figure class="bars"><figcaption>Szpital – Karpacka · pojazdy na dobę</figcaption><div><span>2016 · szacunek z pomiarów</span><b>20 142</b></div><i aria-hidden="true" class="red" style="width:100.00%"></i><div><span>2019 · prognoza z 2017 r.</span><b>11 530</b></div><i aria-hidden="true" class="grey" style="width:57.24%"></i></figure><p>Szacunek z 2016 r. był <b>o 74,7% wyższy</b> od prognozy na 2019 r. W październiku 2026 r. ZDiK potwierdził, że dla tego odcinka nie ma nowszej prognozy.</p>
-<p class="fact-source"><a style="border:0;padding:0;text-decoration:underline" href="dane.html#porownanie-efektar-sweco">Pomiary i prognozy dla Lwowskiej</a></p></div>
-<div id="obwodnica"><p class="kicker">Obwodnica · DK94</p><p class="impact">+31,2%</p><h3>O tyle wzrósł ruch w latach 2015–2025</h3><figure class="bars"><figcaption>Ruch na obwodnicy · pojazdy na dobę</figcaption><div><span>2015</span><b>8 582</b></div><i aria-hidden="true" class="grey" style="width:76.24%"></i><div><span>2020/2021</span><b>9 487</b></div><i aria-hidden="true" class="grey" style="width:84.28%"></i><div><span>2025</span><b>11 257</b></div><i aria-hidden="true" class="red" style="width:100.00%"></i></figure><h3>Przy Sudeckiej już w 2011 roku odnotowano przekroczenia norm hałasu</h3>
-<p>W nocy przy ul. Sudeckiej 24 zmierzono <b>61,5 dB</b>. Jak głośno jest dziś przy naszych domach?</p>
-<p class="fact-source"><a style="border:0;padding:0;text-decoration:underline" href="zrodla.html#dokumentacja-2011">Pomiar przy Sudeckiej</a> · <a style="border:0;padding:0;text-decoration:underline" href="dane.html#ruch-dk94">Ruch na DK94</a></p>
-</div>
-<div id="luki-w-ocenie"><p class="kicker">Park handlowy · Lwowska</p><h3>RDOŚ i sanepid dwukrotnie wskazały na potrzebę pełnej oceny. Prezydent jej nie wymagał.</h3>
-<p>W dokumentacji parku przewidziano ruch rzędu <b>6 000 samochodów osobowych, 120 dostawczych i 14 ciężarowych na dobę.</b></p>
-<p>28 lipca 2025 r. RDOŚ w Krakowie i tarnowski sanepid wskazały na potrzebę zbadania m.in. tego, jak hałas i dodatkowy ruch wpłyną na mieszkańców i pobliski szpital. We wrześniu, po uzupełnieniu dokumentacji, obie instytucje podtrzymały swoje stanowiska.</p>
-<p>3 grudnia 2025 r. prezydent wydał decyzję środowiskową bez wymogu pełnej oceny. Powołał się m.in. na obliczenia hałasu urządzeń i pojazdów na terenie parku.</p>
-<p><b>A co z samochodami, zanim wjadą na parking?</b> Ministerstwo Klimatu i Środowiska zapytało miasto, jak uwzględniło ruch na drogach publicznych i jak rozstrzygnęło wątpliwości obu instytucji dotyczące nakładania się oddziaływań.</p>
-<p class="fact-source"><a style="border:0;padding:0;text-decoration:underline" href="inwestycje.html#park-lwowska">Opinie sanepidu i RDOŚ oraz decyzja miasta</a> · <a style="border:0;padding:0;text-decoration:underline" href="zrodla.html#mkis-miasto">Pytania ministerstwa, pkt 5 i 6</a></p></div>
+<div class="alert"><div class="wrap"><b>2027</b><p><strong>Plan, metodyka i miejsca pomiarów powinny być gotowe przed otwarciem obu inwestycji.</strong> Gdy ruszy park handlowy i wróci pełny ruch na Lwowskiej, badania powinny zacząć się od razu.</p><button id="share-button" type="button">Udostępnij sprawę ↗︎</button><span id="share-status" class="sr-only" role="status"></span></div></div>
+<section class="wrap block" id="co-wiemy">
+<p class="label">Petycja mieszkańców · 11.09.2026</p>
+<h2>Dlaczego żądamy badań?</h2>
+<p class="lead">Popieramy rozbudowę Lwowskiej i budowę parku. Miasto w odpowiedzi na petycję nie potwierdziło, że po otwarciu obu inwestycji zbada łączny hałas z obu dróg przy domach.</p>
+<div class="stats">
+<a href="documents/petycja-osiedle-nauczycielskie-wersja-publiczna.pdf"><b>159</b>podpisów pod petycją mieszkańców <small>Petycja · PDF ↗︎</small></a>
+<a href="#lwowska"><b>74,7%</b>o tyle szacunek z 2016 r. przewyższa prognozę na 2019 r.<small>Lwowska ↓</small></a>
+<a href="#obwodnica"><b>+31,2%</b>wzrost ruchu na DK94 od 2015 do 2025 r.<small>Obwodnica ↓</small></a>
+<a href="zrodla.html#dokumentacja-2011"><b>61,5 dB</b>nocny pomiar przy Sudeckiej 24 w 2011 r.<small>Wynik historyczny ↗︎</small></a>
+<a href="#luki-w-ocenie"><b>6 000</b>aut osobowych na dobę w planach parku z 2025 r.<small>Park handlowy ↓</small></a>
 </div></section>
-
-<section class="chapter" id="status">
-<div><p class="kicker">Petycja mieszkańców</p><h2>Czego nie gwarantuje mapa hałasu?</h2></div>
-<div class="human-progress-list">
-<p>Pod <a href="documents/petycja-osiedle-nauczycielskie-wersja-publiczna.pdf">petycją z 11 września 2026 r. (PDF)</a> podpisało się 159 mieszkańców.</p>
-<p id="odpowiedz-miasta"><strong>Popieramy rozbudowę Lwowskiej i budowę parku.</strong> Chcemy wiedzieć, jaki hałas z obu dróg będzie docierał do naszych domów po otwarciu obu inwestycji.</p>
-<p>Miasto zapowiedziało, że zaproponuje miejsca pomiarów w rejonie osiedla przy tworzeniu mapy hałasu na 2027 r. <strong>Samo wskazanie tych miejsc nie gwarantuje badania hałasu skumulowanego.</strong> Miasto nie potwierdziło, czy przeprowadzi takie badanie w dzień i w nocy po otwarciu parku handlowego i przywróceniu pełnego ruchu na Lwowskiej.</p>
-<p class="fact-source"><a href="aktualnosci.html#odpowiedz-miasta">Odpowiedź na petycję</a> · <a href="zrodla.html#miasto-2021">Pismo miasta z wcześniejszymi zaleceniami</a></p>
-<h3 id="ministerstwo">Stanowisko Ministerstwa Klimatu i Środowiska</h3>
-<p>29 grudnia 2026 r. ministerstwo wyjaśniło, że sama mapa i program ochrony przed hałasem nie wystarczą do oceny tego, co odczuwamy na osiedlu. Zapytało miasto m.in. o termin i zakres badań.</p>
-<p class="fact-source"><a href="zrodla.html#mkis-miasto">Treść pism ministerstwa</a></p>
-</div></section>
-
-<section class="chapter" id="czego-chcemy">
-<div><p class="kicker">Nasze postulaty</p><h2>Co trzeba przygotować w 2027 roku?</h2></div>
-<div><p>Chcemy, żeby <strong>już w 2027 roku, przed otwarciem obu inwestycji,</strong> miasto zatwierdziło plan badań, metodykę i konkretne punkty pomiarowe na Osiedlu Nauczycielskim.</p>
-<p>Gdy park handlowy będzie już otwarty, a na Lwowskiej wróci pełny ruch, <strong>pomiary powinny ruszyć od razu.</strong> Do tego czasu musi być jasne, gdzie i jak mierzyć hałas.</p>
-<h3>Jakich badań oczekujemy?</h3>
-<ol class="human-ask-list"><li>Pomiaru łącznego hałasu z Lwowskiej i obwodnicy w kilku miejscach przy domach, w dzień i w nocy.</li>
-<li>Równoczesnego liczenia pojazdów na obu drogach i nowej prognozy ruchu uwzględniającej dojazdy do parku.</li></ol>
-<p>Chcemy, by miasto zakończyło pomiary <strong>najpóźniej w ciągu trzech miesięcy od otwarcia drugiej z inwestycji.</strong></p>
-<p class="human-statement">Na podstawie wyników chcemy ustalić, czy i jak dodatkowo chronić domy przed hałasem.</p></div></section>
-<section class="more" id="dokumenty"><div class="wrap"><h2>Materiały inicjatywy</h2>
-<nav class="human-link-grid" aria-label="Materiały i kontakt"><a id="historia" href="historia-sprawy.html">Historia sprawy</a><a href="dane.html">Dane i metodologia</a><a href="inwestycje.html">Inwestycje</a><a id="aktualnosci" href="aktualnosci.html">Aktualności</a><a href="zrodla.html">Dokumenty</a><a href="media.html">Media</a><a id="kontakt" href="mailto:ciszejnaosiedlunauczycielskim@gmail.com">Kontakt</a></nav></div></section>
+<section class="wrap block split" id="lwowska">
+<div><p class="label">01 &nbsp; / &nbsp; Lwowska · DK73</p>
+<h2 id="dane">W 16 godzin więcej pojazdów niż w prognozie na całą dobę</h2>
+<p>6 i 7 kwietnia 2016 r. między szpitalem św. Łukasza a Karpacką od 6.00 do 22.00 naliczono kolejno <strong>14 447 i 14 840 pojazdów</strong>. Do obliczeń hałasu rok później przyjęto prognozę na 2019 r. wynoszącą 11 530 pojazdów na dobę.</p>
+<p>7 października 2026 r. ZDiK potwierdził, że nie ma nowszej prognozy dla tego odcinka.</p>
+<p class="refs"><a href="dane.html#porownanie-efektar-sweco">Pomiary i prognozy</a> · <a href="zrodla.html#zdik-prognoza-2026">Odpowiedź ZDiK</a></p></div>
+<div><figure class="traffic"><figcaption>Szpital – Karpacka · pojazdy na dobę</figcaption><div class="series"><span>2016 · szacunek EFEKTAR</span><b>20 142</b><span class="track" aria-hidden="true"><i class="accent" style="width:100.000%"></i></span></div><div class="series"><span>2019 · prognoza SWECO z 2017 r.</span><b>11 530</b><span class="track" aria-hidden="true"><i class="" style="width:57.244%"></i></span></div><div class="series"><span>2039 · prognoza SWECO z 2017 r.</span><b>10 580</b><span class="track" aria-hidden="true"><i class="" style="width:52.527%"></i></span></div><p><b>8 612 pojazdów różnicy</b>Szacunek z 2016 r. był o 74,7% wyższy od prognozy na 2019 r. To porównanie dwóch różnych lat i metod.</p></figure>
+<details><summary>Ciężarówki i cicha nawierzchnia</summary>
+<p>EFEKTAR oszacował ruch ciężarówek na 3 128 dziennie w 2016 r. SWECO prognozowało 1 339 na 2019 r. W obliczeniach przyjęto redukcję hałasu o 5 dB dzięki nawierzchni SMA8. Chcemy sprawdzić w terenie, jaki efekt daje po otwarciu drogi.</p><a href="inwestycje.html#lwowska">Zabezpieczenia na Lwowskiej</a></details></div>
+</section>
+<section class="wrap block split" id="obwodnica">
+<div><p class="label">02 &nbsp; / &nbsp; Obwodnica · DK94</p><h2>Po otwarciu A4 ruch spadł. Potem zaczął rosnąć.</h2>
+<p>W 2011 r. stwierdzono przekroczenia norm hałasu w rejonie obwodnicy. Przy Sudeckiej 24 zmierzono <strong>63,4 dB w dzień i 61,5 dB w nocy.</strong> Od tamtej pory zmienił się ruch na trasie.</p>
+<p>Wzrost liczby aut o 31,2% nie oznacza takiego samego wzrostu hałasu. Jak głośno jest dziś pod tym samym adresem?</p>
+<p class="refs"><a href="zrodla.html#dokumentacja-2011">Pomiar z 2011 r.</a> · <a href="dane.html#ruch-dk94">Pełna seria GPR</a></p></div>
+<div><figure class="traffic"><figcaption>Węzeł Tuchowska – węzeł Lwowska · pojazdy na dobę</figcaption><div class="series"><span>2015</span><b>8 582</b><span class="track" aria-hidden="true"><i class="" style="width:76.237%"></i></span></div><div class="series"><span>2020/2021</span><b>9 487</b><span class="track" aria-hidden="true"><i class="" style="width:84.276%"></i></span></div><div class="series"><span>2025</span><b>11 257</b><span class="track" aria-hidden="true"><i class="accent" style="width:100.000%"></i></span></div><p><b>+2 675 pojazdów na dobę</b>Tak zmienił się ruch na tym odcinku DK94 w ciągu dekady według Generalnego Pomiaru Ruchu.</p></figure></div></section>
+<section class="wrap block" id="luki-w-ocenie"><p class="label">03 &nbsp; / &nbsp; Park handlowy Lwowska</p>
+<h2>Jak dojazdy do parku wpłyną na hałas przy domach?</h2>
+<div class="split"><div><figure><img src="assets/img/park.webp" width="1080" height="608" loading="lazy" alt="Wizualizacja zabudowy parku handlowego z parkingiem"><figcaption>Wizualizacja inwestora · <a href="https://redkomdevelopment.com/retail/tarnow/">REDKOM Development ↗︎</a></figcaption></figure>
+<p>Około 35 000 m² powierzchni handlowej, blisko 30 lokali, kino i około 1 200 miejsc parkingowych. W założeniach przyjęto dziennie około <strong>6 000 aut osobowych, 120 dostawczych i 14 ciężarowych.</strong> Nie wiemy, ile z nich przejedzie obok osiedla.</p>
+<a class="refs" href="https://bip.malopolska.pl/api/files/3985631#page=13">Dane o ruchu · decyzja, str. 13 (PDF) ↗︎</a></div>
+<div><h3>Dwie instytucje wskazały potrzebę pełnej oceny. Prezydent jej nie wymagał.</h3>
+<ol class="steps"><li><b>28 lipca 2025</b>RDOŚ i sanepid wskazują potrzebę oceny oddziaływania parku na środowisko. Wśród pytań są hałas, ruch i wpływ na domy oraz szpital.</li>
+<li><b>10 i 15 września 2025</b>Po uzupełnieniu dokumentacji stanowiska podtrzymują kolejno <a href="zrodla.html#rdos-2025">RDOŚ</a> i <a href="zrodla.html#ppis-2025">sanepid</a>.</li>
+<li><b>3 grudnia 2025</b>Prezydent Tarnowa uznaje analizy za wystarczające. Wskazuje m.in. na obliczenia dla urządzeń i ruchu na terenie parku, które nie wykazały przewidywanych przekroczeń na terenach chronionych.</li></ol>
+<a class="refs" href="inwestycje.html#park-lwowska">Stanowiska i uzasadnienie decyzji →</a></div></div></section>
+<section id="ministerstwo" class="dark"><div class="wrap block">
+<p class="label">Ministerstwo Klimatu i Środowiska · 29.12.2026</p>
+<h2>Ministerstwo pyta o termin i zakres badań</h2>
+<blockquote>„Z tego względu powoływanie się wyłącznie na wyniki strategicznego mapowania hałasu i ustalenia programu ochrony środowiska przed hałasem nie jest wystarczające do oceny aktualnych uciążliwości akustycznych zgłaszanych przez mieszkańców Osiedla Nauczycielskiego.”</blockquote>
+<p class="fileid">Pismo do Prezydenta Tarnowa · DIŚ-V.055.104.2026.ALS</p>
+<div class="split"><div><h3>Do prezydenta Tarnowa</h3><p>Na jakich danych oparto obliczenia? Jak uwzględniono dojazdy do parku? Czy badania obejmą obie drogi łącznie?</p><a href="zrodla.html#mkis-miasto">7 pytań · wyciąg z pisma →</a></div>
+<div><h3>Do urzędu marszałkowskiego</h3><p>Jakie działania podjęto po zgłoszeniach mieszkańców? Jak sprawdzano skuteczność działań ograniczających hałas?</p><a href="zrodla.html#mkis-region">4 pytania · wyciąg z pisma →</a></div></div></div></section>
+<section id="status" class="wrap block split">
+<div><p class="label">04 &nbsp; / &nbsp; Odpowiedź miasta</p><h2>Czego nie gwarantuje punkt na mapie?</h2>
+<p>Strategiczna mapa może pokazać długookresowy hałas z obu dróg. Mikrofon ustawiony na osiedlu może posłużyć do sprawdzenia obliczeń modelu. Sam wybór miejsca nie mówi jeszcze, kiedy odbędą się pomiary ani jaki ruch przyjęto w obliczeniach.</p>
+<p><strong>Hałas skumulowany</strong> to w naszym przypadku łączny hałas z Lwowskiej i obwodnicy docierający do tego samego domu. Chcemy go zmierzyć w dzień i w nocy, gdy klienci zaczną już dojeżdżać do parku. Liczenie pojazdów w tym samym czasie pomoże też opracować nową prognozę.</p>
+<a class="refs" href="dane.html#jak-czytac-mape">Jak sprawdzić wyniki modelu? →</a></div>
+<div id="odpowiedz-miasta"><table class="status"><caption>Co wynika z odpowiedzi na petycję?</caption><thead><tr><th scope="col">Zakres</th><th scope="col">Stan na 22.10.2026</th></tr></thead><tbody><tr><th scope="row">Prace nad mapą na 2027 r.</th><td class="s0">Zapowiedziane</td></tr><tr><th scope="row">Propozycje punktów przy osiedlu</th><td class="s0">Zapowiedziane</td></tr><tr><th scope="row">Finansowanie badań (zapowiedź wpisania do projektu budżetu)</th><td class="s1">Częściowo potwierdzone</td></tr><tr><th scope="row">Zatwierdzone punkty i metodyka</th><td class="s2">Brak potwierdzenia</td></tr><tr><th scope="row">Łączna ocena DK73 i DK94</th><td class="s2">Brak potwierdzenia</td></tr><tr><th scope="row">Pomiary po otwarciu obu inwestycji</th><td class="s2">Brak potwierdzenia</td></tr><tr><th scope="row">Nowa prognoza ruchu</th><td class="s2">Brak potwierdzenia</td></tr><tr><th scope="row">Zakończenie pomiarów do 3 miesięcy</th><td class="s2">Brak potwierdzenia</td></tr></tbody></table>
+<p class="refs">Źródło wszystkich pozycji · <a href="aktualnosci.html#odpowiedz-miasta">Odpowiedź miasta z 22.10.2026</a> · <a href="zrodla.html#miasto-odpowiedz-2026">Opis pisma</a>. Brak potwierdzenia nie oznacza odmowy.</p></div></section>
+<section id="czego-chcemy" class="paper"><div class="block wrap"><p class="label">Nasze postulaty</p><h2>Przygotowania teraz, pomiary od razu po otwarciu</h2><p>Takiego harmonogramu oczekujemy od miasta. Terminy są propozycją mieszkańców.</p>
+<ol class="plan">
+<li><h3>W 2027 roku</h3>Przed otwarciem obu inwestycji zatwierdzić plan, metodykę i punkty przy domach w różnych częściach osiedla. Przygotować model akustyczny, zabezpieczyć pieniądze i wybrać wykonawcę.</li>
+<li><h3>Od razu po otwarciu</h3>Gdy działa park i wraca pełny ruch na Lwowskiej, zmierzyć łączny hałas z obu dróg w dzień i w nocy. Jednocześnie policzyć pojazdy według rodzaju i przygotować prognozę uwzględniającą dojazdy do parku.</li>
+<li><h3>Do trzech miesięcy</h3>Zakończyć pomiary najpóźniej trzy miesiące od późniejszego z dwóch zdarzeń – otwarcia parku lub przywrócenia pełnego ruchu na Lwowskiej.</li>
+<li><h3>Po badaniach</h3>Opublikować wyniki. Jeśli potrzebna będzie dodatkowa ochrona, porównać rozwiązania, wdrożyć wybrane zabezpieczenia i sprawdzić ich skuteczność.</li></ol></div></section>
+<section class="wrap block" id="dokumenty"><p class="label">Śledź sprawę</p><h2>Dokumenty, wiadomości i kontakt</h2>
+<nav class="resources" aria-label="Materiały i kontakt"><a id="aktualnosci" href="aktualnosci.html">Aktualności</a><a href="zrodla.html">Sprawdź dokumenty</a><a id="historia" href="historia-sprawy.html">Historia od 2011 r.</a><a href="dane.html">Dane i metodologia</a><a href="media.html">Dla mediów</a><a id="kontakt" href="mailto:ciszejnaosiedlunauczycielskim@gmail.com">Napisz do nas</a></nav></section>
 </main>
+
 
   <footer class="site-footer">
     <div class="wrap corporate-footer">
@@ -147,12 +138,12 @@
       <nav class="footer-nav" aria-label="Nawigacja w stopce">
         <a href="historia-sprawy.html">Historia</a>
         <a href="dane.html">Dane</a>
-        <a href="inwestycje.html">Otoczenie</a>
+        <a href="inwestycje.html">Inwestycje</a>
         <a href="aktualnosci.html">Aktualności</a>
         <a href="media.html">Media</a>
         <a href="zrodla.html">Dokumenty</a>
       </nav>
-      <a class="footer-contact" href="mailto:ciszejnaosiedlunauczycielskim@gmail.com">Kontakt</a>
+      <a class="footer-contact" href="mailto:ciszejnaosiedlunauczycielskim@gmail.com">Kontakt ↗</a>
     </div>
     <div class="wrap footer-meta">
       <span>© <span id="year"></span> Ciszej na Osiedlu Nauczycielskim</span>
@@ -160,6 +151,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/app.js?v=44" defer></script>
+  <script src="assets/js/osiedle.js?v=101" defer></script>
 </body>
 </html>
+
